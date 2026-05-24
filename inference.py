@@ -13,17 +13,6 @@ pipe = pipeline("text-generation", model=model, tokenizer=tokenizer)
 
 
 def generate_prompt(persona: str, task: str, max_new_tokens: int = 256) -> str:
-    """
-    Generate an enhanced system prompt given a persona and task description.
-
-    Args:
-        persona: Who the AI should act as (e.g. "Senior Python Developer")
-        task: What the AI should help with (e.g. "code review and refactoring")
-        max_new_tokens: Maximum length of the generated prompt
-
-    Returns:
-        A detailed, structured system prompt ready to use with any LLM.
-    """
     instruction = (
         f"### Instruction: Act as a {persona} who specializes in {task}. "
         f"Write a prompt for yourself.\n\n### Response:"
