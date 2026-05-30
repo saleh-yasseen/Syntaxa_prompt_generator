@@ -85,4 +85,4 @@ This model was built to power the prompt generation feature on [PromptHub](https
 
 ## Author
 
-Saleh — [HuggingFace](https://huggingface.co/saleen) · [GitHub](https://github.com/saleen)
+Saleh — [HuggingFace](https://huggingface.co/saleen) · [GitHub](https://github.com/saleh-yasseen)
